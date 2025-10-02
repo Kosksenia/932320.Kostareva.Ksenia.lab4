@@ -1,0 +1,223 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные стили */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #2e5473;
+    background-color: #edeef0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    background-color: #507299;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Main Layout */
+.main-layout {
+    display: flex;
+    flex: 1;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Sidebars */
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+}
+
+.sidebar-nav li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-nav a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #2e5473;
+    text-decoration: none;
+    background-color: #e1e5eb;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.sidebar-nav a:hover {
+    background-color: #d0d0d0;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+    background-color: #e1e5eb;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.sidebar-block {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 6px;
+    border: 1px solid #d0d0d0;
+}
+
+.sidebar-block h3 {
+    color: #2e5473;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.sidebar-block p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.sidebar-note {
+    font-style: italic;
+    color: #666;
+    font-size: 0.8rem;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* Posts */
+.post {
+    background-color: white;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.post-content h3 {
+    color: #2e5473;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.post-content p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.post-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Post Actions */
+.post-actions {
+    border-top: 1px solid #e1e5eb;
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+.action-link {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: #507299;
+    text-decoration: none;
+    margin-right: 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.action-link:hover {
+    background-color: #e1e5eb;
+}
+
+/* Footer */
+.footer {
+    background-color: #2e5473;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .main-layout {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    
+    .sidebar {
+        width: 100%;
+    }
+    
+    .left-sidebar {
+        order: 2;
+    }
+    
+    .main-content {
+        order: 1;
+        max-width: 100%;
+    }
+    
+    .right-sidebar {
+        order: 3;
+    }
+    
+    .header {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .post {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .post-actions {
+        text-align: center;
+    }
+    
+    .action-link {
+        display: block;
+        margin: 0.5rem 0;
+    }
+}
